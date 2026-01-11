@@ -1,0 +1,21 @@
+.footer {
+  width: 100%;
+  background-color: #c25858;
+  color: white;
+}
+.footer a {
+  color: #351e79;
+  text-decoration: none;
+}
+.footer-content {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 0;
+  text-align: left;
+  font-size: 20px;
+}
+
+.footer iframe {
+  display: block;
+  margin: 20px auto;
+}
